@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hướng dẫn số 18-HD/BTCTW — Chi bộ Nhà In Thông tấn xã Việt Nam</title>
+  <meta name="description" content="Video tuyên truyền Hướng dẫn số 18-HD/BTCTW ngày 27/12/2026 của Ban Tổ chức Trung ương về nghiệp vụ công tác đảng viên — Chi bộ Nhà In Thông tấn xã Việt Nam (Đảng bộ Công ty TNHH MTV ITAXA)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson: #9b0b0b;
+      --crimson-dark: #5c0404;
+      --gold: #ffd54f;
+      --gold-soft: #fff3c4;
+      --cream: #fffdf6;
+      --ink: #241812;
+      --muted: #645348;
+      --border: #ecd9b5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #a81212 0%, #6b0606 48%, #3c0202 100%);
+      color: var(--ink);
+      min-height: 100vh;
+      padding: 20px 14px 44px;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .hero {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 22px;
+    }
+    .unit-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1.5px solid rgba(255, 213, 79, 0.65);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(22px, 4.2vw, 34px);
+      font-weight: 900;
+      color: var(--gold-soft);
+      line-height: 1.25;
+      text-wrap: balance;
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+      margin-bottom: 8px;
+    }
+    .hero-sub {
+      font-size: clamp(14px, 2.5vw, 17px);
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .panel {
+      background: var(--cream);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+    .panel-bar {
+      background: linear-gradient(90deg, #b71c1c, #8e0808);
+      border-bottom: 4px solid #f5c542;
+      color: var(--gold);
+      padding: 14px 20px;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.4px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .panel-bar span.meta {
+      font-size: 13px;
+      font-weight: 600;
+      color: #fff3c4;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 380px) 1fr;
+      gap: 24px;
+      padding: 24px;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: 1fr; padding: 16px; }
+    }
+    .player-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .video-frame {
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 9 / 16;
+      background: #1a0404;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 3px solid #e6c07b;
+      box-shadow: 0 12px 30px rgba(80, 10, 10, 0.28);
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      background: #140202;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      width: 100%;
+      max-width: 360px;
+    }
+    .btn {
+      flex: 1 1 140px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: linear-gradient(135deg, #c61a1a, #8e0808);
+      color: #fff8dc;
+      box-shadow: 0 6px 16px rgba(155, 11, 11, 0.28);
+    }
+    .btn-secondary {
+      background: #fff5d6;
+      color: #7c0808;
+      border: 1.5px solid #e2b857;
+    }
+    .copy-msg {
+      font-size: 13px;
+      font-weight: 600;
+      color: #1b5e20;
+      min-height: 20px;
+      text-align: center;
+    }
+    .info-col h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--crimson);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+    .lead {
+      font-size: 14.5px;
+      color: #3a2a20;
+      margin-bottom: 14px;
+    }
+    .toc {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .toc li {
+      background: #fff;
+      border: 1.5px solid #efe1c4;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 14px;
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+    }
+    .toc b {
+      color: var(--crimson);
+      min-width: 24px;
+    }
+    .note {
+      background: #fff6de;
+      border-left: 4px solid #c61a1a;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: #4a2e19;
+    }
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      color: rgba(255, 243, 196, 0.88);
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="unit-badge">★ Chi bộ Nhà In Thông tấn xã Việt Nam ★</div>
+      <h1>Hướng dẫn số 18-HD/BTCTW về Nghiệp vụ Công tác Đảng viên</h1>
+      <p class="hero-sub">Tài liệu tuyên truyền trực quan dành cho cấp ủy, chi bộ và đảng viên thuộc Đảng bộ Công ty TNHH MTV ITAXA</p>
+    </header>
+
+    <main class="panel">
+      <div class="panel-bar">
+        <span>CHI BỘ NHÀ IN THÔNG TẤN XÃ VIỆT NAM</span>
+        <span class="meta">Số 18-HD/BTCTW • Ngày 27/12/2026</span>
+      </div>
+
+      <div class="grid">
+        <div class="player-col">
+          <div class="video-frame">
+            <video controls playsinline preload="metadata">
+              <source src="1230_Video_FB_Chi_Bo_Nha_In_TTXVN_V01.mp4" type="video/mp4" />
+              Trình duyệt của bạn không hỗ trợ phát video trực tiếp. Vui lòng bấm nút Tải video bên dưới.
+            </video>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="1230_Video_FB_Chi_Bo_Nha_In_TTXVN_V01.mp4" download="1230_Video_FB_Chi_Bo_Nha_In_TTXVN_V01.mp4">⬇ Tải video MP4</a>
+            <button class="btn btn-secondary" type="button" id="copyBtn">🔗 Sao chép link</button>
+          </div>
+          <div class="copy-msg" id="copyMsg"></div>
+        </div>
+
+        <div class="info-col">
+          <h2>Nội dung chính trong video (12 trang sổ tay)</h2>
+          <p class="lead">Tóm lược những điểm mới trọng tâm và lưu ý khi thực hiện Hướng dẫn số 18-HD/BTCTW ngày 27/12/2026 của Ban Tổ chức Trung ương:</p>
+          <ol class="toc">
+            <li><b>01.</b><span>Hiệu lực từ 27/12/2026 và 03 công cụ điện tử cốt lõi của công tác đảng viên.</span></li>
+            <li><b>02.</b><span>Điểm mới nổi bật: chuyển từ hồ sơ giấy sang hồ sơ điện tử, ký số và mã QR.</span></li>
+            <li><b>03.</b><span>Quy trình 04 bước xét kết nạp đảng viên và thời hạn xử lý từng cấp.</span></li>
+            <li><b>04.</b><span>Khai lý lịch đảng viên và thủ tục công nhận đảng viên chính thức.</span></li>
+            <li><b>05.</b><span>Cập nhật thông tin thay đổi trên Sổ tay đảng viên điện tử và rà soát cuối năm.</span></li>
+            <li><b>06.</b><span>Chuyển sinh hoạt đảng chính thức, tạm thời và các trường hợp dùng bản giấy.</span></li>
+            <li><b>07.</b><span>Miễn công tác, sinh hoạt đảng; phân công nhiệm vụ và giữ mối liên hệ nơi cư trú.</span></li>
+            <li><b>08.</b><span>Quản lý thẻ đảng viên, 04 đợt xét tặng Huy hiệu Đảng và 05 việc đảng viên cần nhớ.</span></li>
+          </ol>
+          <div class="note">
+            <b>Nắm chắc quy định, làm đúng quy trình.</b> Khi có nội dung cần trao đổi thêm trong quá trình thực hiện, đề nghị các đồng chí liên hệ Chi ủy Chi bộ Nhà In Thông tấn xã Việt Nam để được hướng dẫn kịp thời.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      Chia sẻ bởi <strong>Trịnh Thị An</strong> • Chi bộ Nhà In Thông tấn xã Việt Nam (Đảng bộ Công ty TNHH MTV ITAXA)
+    </footer>
+  </div>
+
+  <script>
+    const copyBtn = document.getElementById('copyBtn');
+    const copyMsg = document.getElementById('copyMsg');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          copyMsg.textContent = 'Đã sao chép đường link để gửi Zalo / Facebook.';
+        } catch (e) {
+          copyMsg.textContent = window.location.href;
+        }
+        setTimeout(() => { copyMsg.textContent = ''; }, 4000);
+      });
+    }
+  </script>
+</body>
+</html>
